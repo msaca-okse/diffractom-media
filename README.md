@@ -10,3 +10,7 @@ downloads the files and checks them. A new or changed file: `gh release upload d
 -R msaca-okse/diffractom-media`, and its sha256 in `docs/media.json`.
 
 License: Apache-2.0, as diffractom.
+
+`readme/` holds the images of the diffractom README as plain files (raw.githubusercontent.com serves them as
+image/webp, which PyPI's image proxy accepts); `readme/pypi/` holds smaller copies of the large animations for the
+PyPI page.
